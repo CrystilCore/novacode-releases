@@ -14,10 +14,15 @@
     "dark": "/logo/icon.svg",
     "href": "https://crystilcore.github.io/novacode/"
   },
-  "appearance": { "default": "dark" },
+  "appearance": {
+    "default": "dark"
+  },
   "navbar": {
     "links": [
-      { "label": "Website", "href": "https://crystilcore.github.io/novacode/" }
+      {
+        "label": "Website",
+        "href": "https://crystilcore.github.io/novacode/"
+      }
     ],
     "primary": {
       "type": "button",
@@ -29,7 +34,17 @@
     "groups": [
       {
         "group": "Getting started",
-        "pages": ["index", "install", "project-types"]
+        "pages": [
+          "index",
+          "install",
+          "project-types"
+        ]
+      },
+      {
+        "group": "About",
+        "pages": [
+          "credits"
+        ]
       }
     ]
   },
