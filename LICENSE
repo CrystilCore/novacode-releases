@@ -11,10 +11,13 @@ You may:
   - share links to NovaCode's website and releases.
 
 Your projects are yours. Anything you make with NovaCode (your code, sprites,
-sounds and other assets, and the files NovaCode exports from them: .sbn, .sb3,
-web pages and apps) belongs to you. You may share, publish and sell them. An
-exported web page or app contains a small player from NovaCode so it can run;
-you may share it as part of your exported project, unchanged.
+sounds and other assets, and the files NovaCode exports from them: .sbn, .nova,
+.sb3, web pages and apps) belongs to you. You may share, publish and sell them.
+
+An exported web page or app contains NovaCode's player so it can run. The player
+has its own, much freer licence (PLAYER-LICENSE.txt: MIT No Attribution, which
+comes with every export): you may use, copy, change, share and sell it, with your
+projects or on its own, and no credit is needed.
 
 Without written permission from CrystilCore you may not:
   - copy, change, or redistribute NovaCode itself or its source code;
